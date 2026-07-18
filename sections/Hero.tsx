@@ -1,12 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Stars from "./Stars";
+import Stars from "@/components/effects/Stars";
 
 export default function Hero() {
   return (
     <main className="relative flex min-h-screen items-center justify-center overflow-hidden bg-black text-white">
-
       <Stars />
 
       <div className="absolute inset-0 bg-gradient-to-b from-black via-neutral-950 to-black" />
@@ -49,7 +48,7 @@ export default function Hero() {
             scale: 1.08,
             boxShadow: "0 0 30px rgba(255,0,0,.35)",
           }}
-          whileTap={{ scale: .96 }}
+          whileTap={{ scale: 0.96 }}
           className="mt-10 border border-red-600 px-10 py-4"
         >
           Explore

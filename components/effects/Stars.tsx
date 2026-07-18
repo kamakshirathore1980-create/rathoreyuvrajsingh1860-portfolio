@@ -1,5 +1,5 @@
 "use client";
 
 export default function Stars() {
-  return null;
+  return <div>Stars</div>;
 }
